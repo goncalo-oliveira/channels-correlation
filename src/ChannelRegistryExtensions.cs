@@ -4,6 +4,9 @@ using Faactory.Channels.Correlation;
 namespace Faactory.Channels;
 #pragma warning restore IDE0130
 
+/// <summary>
+/// Extension methods for <see cref="IChannel"/> to access the channel response registry.
+/// </summary>
 public static class ChannelRegistryExtensions
 {
     /// <summary>
