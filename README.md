@@ -2,6 +2,9 @@
 
 Provides a lightweight request/response correlation mechanism for **Channels**.
 
+> [!IMPORTANT]
+> This repository is no longer maintained. Correlation features have been integrated into the main [Channels](https://github.com/goncalo-oliveira/channels) repository.
+
 It allows you to send a message through a channel and asynchronously wait for a specific response that matches a predicate.
 
 This is useful for:
